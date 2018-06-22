@@ -8,12 +8,17 @@ The extension of Delhi Metro to Dwarka is among the key reasons of the hike in i
 
 The developments in Dwarka property continues ramping up with various malls, restaurants, hotels, shopping complexes, and so on. Arranged. The upcoming jobs in Dwarka include:
 
-• A ten-acre fashion hub to serve the entertainment purposes,
-• Delhi’s major ISBT (Inter State Bus Terminus) at Sector 23,
-• India’s major Exhibition and Convention Centre in Sector 24 on a 35 acre area,
-• Seven sports complexes designed, one has been made,
-• Many 5 and six star hotels throughout the sub-city.
-• They are most likely to be ready in next 3–4 months before the Commonwealth Games in October this year.
+* A ten-acre fashion hub to serve the entertainment purposes,
+
+* Delhi’s major ISBT (Inter State Bus Terminus) at Sector 23,
+
+* India’s major Exhibition and Convention Centre in Sector 24 on a 35 acre area,
+
+* Seven sports complexes designed, one has been made,
+
+* Many 5 and six star hotels throughout the sub-city.
+
+* They are most likely to be ready in next 3–4 months before the Commonwealth Games in October this year.
 
 Amongst the major developments of ten acre fashion centre, the major Exhibition Hub by DLF, etc. one of the most spectacular would be coming up of embassies in the area. It can be expected that embassies of at least 39 countries of Central Asia, South Asia, The african continent and Latin America may be allotted land in this portion of the city. When this progress diplomatic partie takes shape, it will lead to an surge upward in the already leaping prices of property in Dwarka.
 

@@ -6,6 +6,8 @@ The main reason for such large-scale development in Dwarka is the scarcity of la
 
 The extension of Delhi Metro to Dwarka is among the key reasons of the hike in it is prices. Other attractive features of metropolis include Golfing Ground, Sport Clubs, Crick info Stadium, ISBT, Amusement Theme parks and water parks. Likewise, it is strategically positioned in proximity to IGI international airport; Dhaula Kuan; the outsourced workers hub, Gurgaon; heart of Delhi, CP and India Gate. There was a time when interiors of Dwarka saw no living souls due to deficiency of electricity and water facilities and residents only stayed at in the peripheral areas. But today, this situation has become a look at old days and the suburb is busy with more plus more people.
 
+![](http://www.linkcrafter.com/wp-content/uploads/2016/05/beautiful-indian-house-plans-with-house-designs-x-house-beautiful-exterior-house-designs-in-india-beautiful-house-designs-india-1024x760.jpg)
+
 The developments in Dwarka property continues ramping up with various malls, restaurants, hotels, shopping complexes, and so on. Arranged. The upcoming jobs in Dwarka include:
 
 * A ten-acre fashion hub to serve the entertainment purposes,
